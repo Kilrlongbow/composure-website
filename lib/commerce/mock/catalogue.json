@@ -1,0 +1,1095 @@
+{
+  "products": [
+    {
+      "handle": "find-your-purpose-tee",
+      "title": "Find Your Purpose Tee",
+      "category": "T-Shirts",
+      "layer": "expressions",
+      "garment": "tee",
+      "price": "55.00",
+      "collections": [
+        "dreamers"
+      ],
+      "updatedAt": "2026-10-12",
+      "colours": [
+        {
+          "name": "Sand",
+          "hex": "#c8bba6",
+          "tone": "light"
+        },
+        {
+          "name": "Black",
+          "hex": "#1b1b1b",
+          "tone": "dark"
+        },
+        {
+          "name": "Navy",
+          "hex": "#1f2940",
+          "tone": "dark"
+        },
+        {
+          "name": "Burgundy",
+          "hex": "#6b1a26",
+          "tone": "dark"
+        }
+      ],
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "soldOut": [
+        "Burgundy/XS",
+        "Navy/XXL"
+      ],
+      "prints": {
+        "front": [
+          {
+            "art": "wordmark-white",
+            "at": "chest"
+          }
+        ],
+        "back": [
+          {
+            "art": "find-your-purpose-white",
+            "at": "back-upper"
+          }
+        ]
+      },
+      "photos": [
+        {
+          "url": "/models/stairs-purpose-split.jpg",
+          "alt": "Find Your Purpose Tee in Sand from the back, and in Navy from the front, on concrete stairs",
+          "width": 1200,
+          "height": 896
+        },
+        {
+          "url": "/models/library-purpose-back.jpg",
+          "alt": "Model in the Sand tee, back print visible, in a library",
+          "width": 1200,
+          "height": 896
+        },
+        {
+          "url": "/models/rooftop-purpose-back.jpg",
+          "alt": "Model on a rooftop in the Sand tee, back print visible",
+          "width": 1200,
+          "height": 896
+        },
+        {
+          "url": "/models/gym-purpose-split.jpg",
+          "alt": "Find Your Purpose Tee in Black, back and front, in a gym",
+          "width": 1200,
+          "height": 896
+        },
+        {
+          "url": "/models/garage-navy-back.jpg",
+          "alt": "Model in the Navy tee from the back in a concrete garage",
+          "width": 1200,
+          "height": 896
+        }
+      ],
+      "description": "An oversized heavyweight tee. On the back: “Find your purpose or you wasting air.”, signed in red. A small wordmark sits on the chest.",
+      "details": {
+        "story": "The statement is set on the back, signed with the Composure signature in red — a line meant for the people walking behind you, and a reminder to keep moving with intention.",
+        "fabric": "Heavyweight cotton jersey with a dense ribbed collar.",
+        "fit": "Oversized, boxy, dropped shoulder. Take your usual size for the relaxed fit shown, size down for a closer one.",
+        "care": [
+          "Wash cold, inside out",
+          "Do not tumble dry",
+          "Iron on reverse, avoiding the print"
+        ]
+      }
+    },
+    {
+      "handle": "essential-tee",
+      "title": "Composure Essential Tee",
+      "category": "T-Shirts",
+      "layer": "foundations",
+      "garment": "tee",
+      "price": "45.00",
+      "collections": [
+        "dreamers"
+      ],
+      "updatedAt": "2026-10-10",
+      "colours": [
+        {
+          "name": "Black",
+          "hex": "#1b1b1b",
+          "tone": "dark"
+        },
+        {
+          "name": "White",
+          "hex": "#f3f1ec",
+          "tone": "light"
+        },
+        {
+          "name": "Burgundy",
+          "hex": "#6b1a26",
+          "tone": "dark"
+        },
+        {
+          "name": "Sand",
+          "hex": "#c8bba6",
+          "tone": "dark"
+        },
+        {
+          "name": "Navy",
+          "hex": "#1f2940",
+          "tone": "dark"
+        }
+      ],
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "soldOut": [
+        "White/XS"
+      ],
+      "prints": {
+        "front": [
+          {
+            "art": "wordmark-{w}",
+            "at": "chest"
+          }
+        ],
+        "back": []
+      },
+      "photos": [
+        {
+          "url": "/models/group-five.jpg",
+          "alt": "Five people in the Essential Tee in Black, White, Burgundy and Sand",
+          "width": 2304,
+          "height": 1728
+        },
+        {
+          "url": "/models/library-sand.jpg",
+          "alt": "Model in the Sand Essential Tee in a wood-panelled library",
+          "width": 1200,
+          "height": 896
+        },
+        {
+          "url": "/models/gym-black.jpg",
+          "alt": "Model in the Black Essential Tee in a gym",
+          "width": 1200,
+          "height": 896
+        },
+        {
+          "url": "/models/rooftop-sand-front.jpg",
+          "alt": "Model in the Sand Essential Tee on a rooftop at golden hour",
+          "width": 1200,
+          "height": 896
+        },
+        {
+          "url": "/models/garage-navy.jpg",
+          "alt": "Model in the Navy Essential Tee in a concrete garage",
+          "width": 1200,
+          "height": 896
+        }
+      ],
+      "description": "The everyday Composure tee: heavyweight, oversized, with the wordmark on the chest. Five colours.",
+      "details": {
+        "story": "The foundation of the wardrobe. No statement on the back — the confidence is in the weight, the cut and a single word on the chest.",
+        "fabric": "Heavyweight cotton jersey with a dense ribbed collar.",
+        "fit": "Oversized, boxy, dropped shoulder. True to size for the relaxed fit shown.",
+        "care": [
+          "Wash cold with similar colours",
+          "Line dry"
+        ]
+      }
+    },
+    {
+      "handle": "did-it-tee",
+      "title": "Did It Tee",
+      "category": "T-Shirts",
+      "layer": "expressions",
+      "garment": "tee",
+      "price": "55.00",
+      "collections": [
+        "dreamers"
+      ],
+      "updatedAt": "2026-10-04",
+      "colours": [
+        {
+          "name": "Black",
+          "hex": "#1b1b1b",
+          "tone": "dark"
+        },
+        {
+          "name": "White",
+          "hex": "#f3f1ec",
+          "tone": "light"
+        }
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "soldOut": [],
+      "prints": {
+        "front": [
+          {
+            "art": "wordmark-{w}",
+            "at": "chest"
+          }
+        ],
+        "back": [
+          {
+            "art": "did-it-{w}",
+            "at": "back-upper"
+          }
+        ]
+      },
+      "photos": [],
+      "description": "Oversized tee with a back print reading “Did it. So you wouldn’t have to.”, signed in red.",
+      "details": {
+        "story": "For the people who go first — who carry the difficult part so the people around them don't have to.",
+        "fabric": "Heavyweight cotton jersey.",
+        "fit": "Oversized, boxy, dropped shoulder. True to size.",
+        "care": [
+          "Wash cold, inside out",
+          "Do not tumble dry"
+        ]
+      }
+    },
+    {
+      "handle": "mark-tee",
+      "title": "Composure Mark Tee",
+      "category": "T-Shirts",
+      "layer": "foundations",
+      "garment": "tee",
+      "price": "50.00",
+      "collections": [
+        "dreamers"
+      ],
+      "updatedAt": "2026-09-30",
+      "colours": [
+        {
+          "name": "Black",
+          "hex": "#1b1b1b",
+          "tone": "dark"
+        },
+        {
+          "name": "White",
+          "hex": "#f3f1ec",
+          "tone": "light"
+        }
+      ],
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "soldOut": [],
+      "prints": {
+        "front": [
+          {
+            "art": "wordmark-{w}",
+            "at": "chest"
+          }
+        ],
+        "back": [
+          {
+            "art": "mark-{l}",
+            "at": "back"
+          }
+        ]
+      },
+      "photos": [
+        {
+          "url": "/products/photos/mark-tee-black.jpg",
+          "alt": "Composure Mark Tee in Black, back view",
+          "width": 1024,
+          "height": 1024
+        }
+      ],
+      "description": "The Composure mark — two triangles, one following the other — printed large across the back.",
+      "details": {
+        "story": "The mark on its own, without illustration. The same shape frames every graphic in the range.",
+        "fabric": "Heavyweight cotton jersey.",
+        "fit": "Oversized, boxy. True to size.",
+        "care": [
+          "Wash cold, inside out",
+          "Do not tumble dry"
+        ]
+      }
+    },
+    {
+      "handle": "onward-and-upward-hoodie",
+      "title": "Onward and Upward Hoodie",
+      "category": "Hoodies",
+      "layer": "expressions",
+      "garment": "hoodie",
+      "price": "120.00",
+      "collections": [
+        "dreamers"
+      ],
+      "updatedAt": "2026-09-26",
+      "colours": [
+        {
+          "name": "Black",
+          "hex": "#1b1b1b",
+          "tone": "dark"
+        }
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "soldOut": [
+        "Black/S"
+      ],
+      "prints": {
+        "front": [
+          {
+            "art": "wordmark-white",
+            "at": "chest"
+          }
+        ],
+        "back": [
+          {
+            "art": "onward-light",
+            "at": "back"
+          }
+        ]
+      },
+      "photos": [
+        {
+          "url": "/products/photos/onward-hoodie-black.jpg",
+          "alt": "Onward and Upward Hoodie in Black, back view",
+          "width": 1024,
+          "height": 1024
+        }
+      ],
+      "description": "Heavyweight hoodie with the “Stay Composed” arc graphic on the back — the line from the “You can't rush greatness” series.",
+      "details": {
+        "story": "Part of the “You can't rush greatness” series. The type bends and stretches, but the word in the middle holds still.",
+        "fabric": "Heavyweight brushed-back fleece.",
+        "fit": "Relaxed, dropped shoulder. True to size.",
+        "care": [
+          "Wash cold, inside out",
+          "Do not tumble dry"
+        ]
+      }
+    },
+    {
+      "handle": "ballerina-chaos-line-hoodie",
+      "title": "Ballerina Chaos Line Hoodie",
+      "category": "Hoodies",
+      "layer": "expressions",
+      "garment": "hoodie",
+      "price": "120.00",
+      "collections": [
+        "ballerina-chaos-line"
+      ],
+      "updatedAt": "2026-10-08",
+      "colours": [
+        {
+          "name": "Black",
+          "hex": "#1b1b1b",
+          "tone": "dark"
+        },
+        {
+          "name": "White",
+          "hex": "#f3f1ec",
+          "tone": "light"
+        }
+      ],
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "soldOut": [
+        "White/XS"
+      ],
+      "prints": {
+        "front": [
+          {
+            "art": "wordmark-{w}",
+            "at": "chest"
+          }
+        ],
+        "back": [
+          {
+            "art": "ballerina-{l}",
+            "at": "back"
+          }
+        ]
+      },
+      "photos": [
+        {
+          "url": "/products/photos/ballerina-hoodie-black.jpg",
+          "alt": "Ballerina Chaos Line Hoodie in Black, worn, back view",
+          "width": 1024,
+          "height": 1024
+        },
+        {
+          "url": "/products/photos/ballerina-hoodie-white.jpg",
+          "alt": "Ballerina Chaos Line Hoodie in White, worn, back view",
+          "width": 1024,
+          "height": 1024
+        }
+      ],
+      "description": "A single-line ballerina drawn across the Composure mark. Poise, made of chaos.",
+      "details": {
+        "story": "One continuous line, looping and tangled, still resolves into balance. The figure is held inside the mark — grace inside the noise.",
+        "fabric": "Heavyweight brushed-back fleece.",
+        "fit": "Relaxed, dropped shoulder. True to size.",
+        "care": [
+          "Wash cold, inside out",
+          "Do not tumble dry",
+          "Iron on reverse, avoiding the print"
+        ]
+      }
+    },
+    {
+      "handle": "ball-collection-hoodie",
+      "title": "Ball Collection Hoodie",
+      "category": "Hoodies",
+      "layer": "expressions",
+      "garment": "hoodie",
+      "price": "120.00",
+      "collections": [
+        "ball-collection"
+      ],
+      "updatedAt": "2026-10-06",
+      "colours": [
+        {
+          "name": "White",
+          "hex": "#f3f1ec",
+          "tone": "light"
+        },
+        {
+          "name": "Black",
+          "hex": "#1b1b1b",
+          "tone": "dark"
+        }
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "soldOut": [],
+      "prints": {
+        "front": [
+          {
+            "art": "wordmark-{w}",
+            "at": "chest"
+          }
+        ],
+        "back": [
+          {
+            "art": "ball-{l}",
+            "at": "back"
+          }
+        ]
+      },
+      "photos": [
+        {
+          "url": "/products/photos/ball-hoodie-white-sky.jpg",
+          "alt": "Ball Collection Hoodie in White, back view against the sky",
+          "width": 1024,
+          "height": 1024
+        },
+        {
+          "url": "/products/photos/ball-hoodie-white-wall.jpg",
+          "alt": "Ball Collection Hoodie in White against a weathered wall",
+          "width": 1024,
+          "height": 1024
+        },
+        {
+          "url": "/products/photos/ball-hoodie-black-model.jpg",
+          "alt": "Ball Collection Hoodie in Black, worn, back view",
+          "width": 1024,
+          "height": 1024
+        },
+        {
+          "url": "/products/photos/ball-hoodie-black.jpg",
+          "alt": "Ball Collection Hoodie in Black, back view",
+          "width": 1024,
+          "height": 1024
+        }
+      ],
+      "description": "A hand-drawn basketball player breaking through the Composure mark, printed large on the back.",
+      "details": {
+        "story": "Movement under pressure. The player is caught mid-drive, the mark holding the frame around him.",
+        "fabric": "Heavyweight brushed-back fleece.",
+        "fit": "Relaxed, dropped shoulder. True to size.",
+        "care": [
+          "Wash cold, inside out",
+          "Do not tumble dry"
+        ]
+      }
+    },
+    {
+      "handle": "ball-collection-tee",
+      "title": "Ball Collection Tee",
+      "category": "T-Shirts",
+      "layer": "expressions",
+      "garment": "tee",
+      "price": "55.00",
+      "collections": [
+        "ball-collection"
+      ],
+      "updatedAt": "2026-10-05",
+      "colours": [
+        {
+          "name": "Black",
+          "hex": "#1b1b1b",
+          "tone": "dark"
+        },
+        {
+          "name": "White",
+          "hex": "#f3f1ec",
+          "tone": "light"
+        }
+      ],
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "soldOut": [
+        "Black/XXL"
+      ],
+      "prints": {
+        "front": [
+          {
+            "art": "wordmark-{w}",
+            "at": "chest"
+          }
+        ],
+        "back": [
+          {
+            "art": "ball-{l}",
+            "at": "back"
+          }
+        ]
+      },
+      "photos": [
+        {
+          "url": "/products/photos/ball-tee-black.jpg",
+          "alt": "Ball Collection Tee in Black, back view",
+          "width": 1024,
+          "height": 1024
+        },
+        {
+          "url": "/products/photos/ball-tee-white.jpg",
+          "alt": "Ball Collection Tee in White, back view",
+          "width": 1024,
+          "height": 1024
+        }
+      ],
+      "description": "The Ball Collection graphic on an oversized heavyweight tee.",
+      "details": {
+        "story": "Movement under pressure, on the lighter layer.",
+        "fabric": "Heavyweight cotton jersey.",
+        "fit": "Oversized, boxy. True to size.",
+        "care": [
+          "Wash cold, inside out",
+          "Do not tumble dry"
+        ]
+      }
+    },
+    {
+      "handle": "apollo-tee",
+      "title": "Apollo Tee",
+      "category": "T-Shirts",
+      "layer": "expressions",
+      "garment": "tee",
+      "price": "60.00",
+      "collections": [
+        "apollo"
+      ],
+      "updatedAt": "2026-09-22",
+      "colours": [
+        {
+          "name": "Black",
+          "hex": "#1b1b1b",
+          "tone": "dark"
+        },
+        {
+          "name": "White",
+          "hex": "#f3f1ec",
+          "tone": "light"
+        }
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "soldOut": [],
+      "prints": {
+        "front": [
+          {
+            "art": "wordmark-{w}",
+            "at": "chest"
+          }
+        ],
+        "back": [
+          {
+            "art": "apollo-{l}",
+            "at": "back"
+          }
+        ]
+      },
+      "photos": [
+        {
+          "url": "/products/photos/apollo-tee-black.jpg",
+          "alt": "Apollo Tee in Black, back view, with dragon sleeve print",
+          "width": 1176,
+          "height": 1600
+        },
+        {
+          "url": "/products/photos/apollo-tee-white.jpg",
+          "alt": "Apollo Tee in White, back view, with dragon sleeve print",
+          "width": 1176,
+          "height": 1600
+        }
+      ],
+      "description": "Apollo with his lyre, engraved into the Composure mark on the back, with a dragon on the sleeve.",
+      "details": {
+        "story": "Classical calm against something wilder. The god of music and light on the back; a dragon unfurling down the sleeve.",
+        "fabric": "Heavyweight cotton jersey.",
+        "fit": "Oversized, boxy. True to size.",
+        "care": [
+          "Wash cold, inside out",
+          "Do not tumble dry"
+        ]
+      }
+    },
+    {
+      "handle": "the-crowd-tee",
+      "title": "The Crowd Tee",
+      "category": "T-Shirts",
+      "layer": "expressions",
+      "garment": "tee",
+      "price": "60.00",
+      "collections": [
+        "the-crowd"
+      ],
+      "updatedAt": "2026-09-18",
+      "colours": [
+        {
+          "name": "White",
+          "hex": "#f3f1ec",
+          "tone": "light"
+        }
+      ],
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "soldOut": [],
+      "prints": {
+        "front": [
+          {
+            "art": "wordmark-red",
+            "at": "chest"
+          }
+        ],
+        "back": [
+          {
+            "art": "the-crowd",
+            "at": "back"
+          }
+        ]
+      },
+      "photos": [
+        {
+          "url": "/products/photos/the-crowd-model.jpg",
+          "alt": "The Crowd Tee, worn, back view with red city print",
+          "width": 1024,
+          "height": 1024
+        },
+        {
+          "url": "/products/photos/the-crowd-flat.jpg",
+          "alt": "The Crowd Tee, back view",
+          "width": 1024,
+          "height": 1024
+        },
+        {
+          "url": "/products/photos/the-crowd-logo-front.jpg",
+          "alt": "The Crowd Tee, front view with red chest wordmark",
+          "width": 1024,
+          "height": 1024
+        },
+        {
+          "url": "/products/photos/the-crowd-logo-sunset.jpg",
+          "alt": "The Crowd Tee worn at sunset, front view",
+          "width": 1024,
+          "height": 1024
+        }
+      ],
+      "description": "A crowded city street, washed in red and cut into the Composure mark. Red wordmark on the chest.",
+      "details": {
+        "story": "Staying yourself in the crowd. The city is printed in red through the mark — the noise, framed.",
+        "fabric": "Heavyweight cotton jersey.",
+        "fit": "Oversized, boxy. True to size.",
+        "care": [
+          "Wash cold, inside out",
+          "Do not tumble dry"
+        ]
+      }
+    },
+    {
+      "handle": "stay-composed-holiday-hoodie",
+      "title": "Stay Composed Holiday Hoodie",
+      "category": "Hoodies",
+      "layer": "expressions",
+      "garment": "hoodie",
+      "price": "110.00",
+      "collections": [
+        "stay-composed"
+      ],
+      "updatedAt": "2026-10-14",
+      "colours": [
+        {
+          "name": "White",
+          "hex": "#f3f1ec",
+          "tone": "light"
+        }
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "soldOut": [],
+      "prints": {
+        "front": [
+          {
+            "art": "wordmark-red",
+            "at": "chest"
+          }
+        ],
+        "back": [
+          {
+            "art": "stay-composed-holiday",
+            "at": "back",
+            "scale": 0.95
+          }
+        ]
+      },
+      "photos": [
+        {
+          "url": "/products/photos/stay-composed-hoodie.jpg",
+          "alt": "Stay Composed Holiday Hoodie in White, back view",
+          "width": 1024,
+          "height": 1024
+        }
+      ],
+      "description": "A nostalgic, retro holiday illustration: “Stay Composed — celebrating the calm within the chaos.”",
+      "details": {
+        "story": "The season is loud. This one is a reminder to celebrate the calm within it.",
+        "fabric": "Heavyweight brushed-back fleece.",
+        "fit": "Relaxed, dropped shoulder. True to size.",
+        "care": [
+          "Wash cold, inside out",
+          "Do not tumble dry"
+        ]
+      }
+    },
+    {
+      "handle": "stay-composed-holiday-tee",
+      "title": "Stay Composed Holiday Tee",
+      "category": "T-Shirts",
+      "layer": "expressions",
+      "garment": "tee",
+      "price": "55.00",
+      "collections": [
+        "stay-composed"
+      ],
+      "updatedAt": "2026-10-14",
+      "colours": [
+        {
+          "name": "White",
+          "hex": "#f3f1ec",
+          "tone": "light"
+        }
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "soldOut": [],
+      "prints": {
+        "front": [
+          {
+            "art": "wordmark-red",
+            "at": "chest"
+          }
+        ],
+        "back": [
+          {
+            "art": "stay-composed-holiday",
+            "at": "back",
+            "scale": 0.95
+          }
+        ]
+      },
+      "photos": [
+        {
+          "url": "/products/photos/stay-composed-tee.jpg",
+          "alt": "Stay Composed Holiday Tee in White, worn, back view",
+          "width": 1024,
+          "height": 1024
+        }
+      ],
+      "description": "The Stay Composed holiday illustration on an oversized tee.",
+      "details": {
+        "story": "Celebrating the calm within the chaos.",
+        "fabric": "Heavyweight cotton jersey.",
+        "fit": "Oversized, boxy. True to size.",
+        "care": [
+          "Wash cold, inside out",
+          "Do not tumble dry"
+        ]
+      }
+    },
+    {
+      "handle": "flower-girl-cap",
+      "title": "Flower Girl Embroidered Cap",
+      "category": "Accessories",
+      "layer": "extensions",
+      "garment": "cap",
+      "price": "40.00",
+      "collections": [
+        "extensions"
+      ],
+      "updatedAt": "2026-10-01",
+      "colours": [
+        {
+          "name": "Bone",
+          "hex": "#ece7dc",
+          "tone": "light"
+        },
+        {
+          "name": "Black",
+          "hex": "#1b1b1b",
+          "tone": "dark"
+        }
+      ],
+      "sizes": [
+        "One Size"
+      ],
+      "soldOut": [],
+      "prints": {
+        "front": [
+          {
+            "art": "script-{l}",
+            "at": "front"
+          }
+        ],
+        "back": []
+      },
+      "photos": [],
+      "description": "A washed six-panel cap with the Composure script embroidered across the front.",
+      "details": {
+        "story": "From the Feminine Embroidered Hats series. The flowing script, stitched rather than printed.",
+        "fabric": "Washed cotton twill, adjustable strap.",
+        "fit": "Unstructured, adjustable.",
+        "care": [
+          "Hand wash cold",
+          "Reshape and air dry"
+        ]
+      }
+    },
+    {
+      "handle": "composure-keychain",
+      "title": "Composure Keychain",
+      "category": "Accessories",
+      "layer": "extensions",
+      "garment": "none",
+      "price": "18.00",
+      "collections": [
+        "extensions"
+      ],
+      "updatedAt": "2026-10-02",
+      "colours": [
+        {
+          "name": "Red",
+          "hex": "#b42c26",
+          "tone": "dark"
+        }
+      ],
+      "sizes": [
+        "One Size"
+      ],
+      "soldOut": [],
+      "prints": {
+        "front": [],
+        "back": []
+      },
+      "photos": [
+        {
+          "url": "/brand/keychains.jpg",
+          "alt": "Two Composure keychains in red enamel and gold: the script and the mark",
+          "width": 1200,
+          "height": 896
+        },
+        {
+          "url": "/brand/keychain-leather.jpg",
+          "alt": "Composure leather keychain with the red mark and signature, in its box",
+          "width": 1200,
+          "height": 896
+        }
+      ],
+      "description": "Red enamel and gold-tone metal: the Composure signature and the mark, on a split ring.",
+      "details": {
+        "story": "The first object beyond the wardrobe. Something small to carry every day.",
+        "fabric": "Enamel-filled zinc alloy, gold-tone finish.",
+        "fit": "Approx. 6 cm.",
+        "care": [
+          "Wipe clean with a dry cloth"
+        ]
+      }
+    }
+  ],
+  "collections": [
+    {
+      "handle": "dreamers",
+      "title": "Dreamer's Collection",
+      "line": "Not for everyone.",
+      "image": {
+        "url": "/models/group-five.jpg",
+        "width": 2304,
+        "height": 1728,
+        "altText": "Five people in Composure tees in a concrete hall"
+      },
+      "description": "The core of Composure. Heavyweight tees and hoodies carrying the lines that started the brand.",
+      "story": [
+        "Every dream starts as a picture of someone you are not yet.",
+        "The Dreamer's Collection is about the long middle — the stretch between the idea and the arrival, where progress is invisible and doubt is loud.",
+        "Find your purpose. Do it so they wouldn't have to. Onward and upward. Lines to carry, not to shout."
+      ]
+    },
+    {
+      "handle": "ballerina-chaos-line",
+      "title": "Ballerina Chaos Line",
+      "line": "Poise, made of chaos.",
+      "image": {
+        "url": "/products/photos/ballerina-hoodie-white.jpg",
+        "width": 1024,
+        "height": 1024,
+        "altText": "Ballerina Chaos Line Hoodie in White, worn, back view"
+      },
+      "description": "A single tangled line that still resolves into balance.",
+      "story": [
+        "Grace is not the absence of chaos. It is what chaos looks like when it is held with intention.",
+        "One continuous line, looping and crossing itself, drawn inside the Composure mark."
+      ]
+    },
+    {
+      "handle": "ball-collection",
+      "title": "Ball Collection",
+      "line": "Movement under pressure.",
+      "image": {
+        "url": "/products/photos/ball-hoodie-white-sky.jpg",
+        "width": 1024,
+        "height": 1024,
+        "altText": "Ball Collection Hoodie in White against the sky"
+      },
+      "description": "A hand-drawn player, caught mid-drive, breaking through the mark.",
+      "story": [
+        "The game moves fast. The best players slow it down in their heads.",
+        "Hoodie and tee, in black and white."
+      ]
+    },
+    {
+      "handle": "apollo",
+      "title": "Apollo",
+      "line": "Classical calm.",
+      "image": {
+        "url": "/products/photos/apollo-tee-black.jpg",
+        "width": 1176,
+        "height": 1600,
+        "altText": "Apollo Tee in Black, back view"
+      },
+      "description": "The god of music and light, engraved into the mark, with a dragon on the sleeve.",
+      "story": [
+        "Order and wildness on one garment. Apollo on the back, a dragon down the arm."
+      ]
+    },
+    {
+      "handle": "the-crowd",
+      "title": "The Crowd",
+      "line": "Stay yourself in the crowd.",
+      "image": {
+        "url": "/products/photos/the-crowd-model.jpg",
+        "width": 1024,
+        "height": 1024,
+        "altText": "The Crowd Tee, worn, back view"
+      },
+      "description": "A city street washed in red, framed by the mark.",
+      "story": [
+        "The noise of the city, cut to the shape of the mark. You are in it, not of it."
+      ]
+    },
+    {
+      "handle": "stay-composed",
+      "title": "Stay Composed",
+      "line": "Celebrating the calm within the chaos.",
+      "image": {
+        "url": "/products/photos/stay-composed-hoodie.jpg",
+        "width": 1024,
+        "height": 1024,
+        "altText": "Stay Composed Holiday Hoodie, back view"
+      },
+      "description": "A seasonal, nostalgic holiday drop.",
+      "story": [
+        "The loudest time of year, and a reminder to keep your calm inside it."
+      ]
+    },
+    {
+      "handle": "extensions",
+      "title": "Extensions",
+      "line": "The world beyond the wardrobe.",
+      "image": {
+        "url": "/brand/keychains.jpg",
+        "width": 1200,
+        "height": 896,
+        "altText": "Composure keychains in red enamel and gold"
+      },
+      "description": "Caps and objects that carry the Composure world into everyday life.",
+      "story": [
+        "Extensions are introduced slowly, only when they add something real to the Composure world."
+      ]
+    }
+  ]
+}
